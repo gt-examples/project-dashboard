@@ -1,0 +1,160 @@
+{
+  "10955b130f50df5a": "Suivez la progression de tous les projets actifs avec les échéances, l'avancement des tâches et la répartition des équipes.",
+  "1146013aa94b9182": "Tableau de bord de projet | Traduction générique",
+  "2389ff8616eb4985": [
+    {
+      "c": [
+        {
+          "c": "Projets totaux",
+          "i": 2,
+          "t": "p"
+        },
+        {
+          "c": {
+            "i": 4,
+            "k": "_gt_n_4",
+            "v": "n"
+          },
+          "i": 3,
+          "t": "p"
+        }
+      ],
+      "i": 1,
+      "t": "div"
+    },
+    {
+      "c": [
+        {
+          "c": "Tâches accomplies",
+          "i": 6,
+          "t": "p"
+        },
+        {
+          "c": [
+            {
+              "i": 8,
+              "k": "_gt_n_8",
+              "v": "n"
+            },
+            " / ",
+            {
+              "i": 9,
+              "k": "_gt_n_9",
+              "v": "n"
+            }
+          ],
+          "i": 7,
+          "t": "p"
+        }
+      ],
+      "i": 5,
+      "t": "div"
+    },
+    {
+      "c": [
+        {
+          "c": "Avancement global",
+          "i": 11,
+          "t": "p"
+        },
+        {
+          "c": [
+            {
+              "i": 13,
+              "k": "_gt_n_13",
+              "v": "n"
+            },
+            "%"
+          ],
+          "i": 12,
+          "t": "p"
+        }
+      ],
+      "i": 10,
+      "t": "div"
+    },
+    {
+      "c": [
+        {
+          "c": "Membres de l'équipe",
+          "i": 15,
+          "t": "p"
+        },
+        {
+          "c": {
+            "i": 17,
+            "k": "_gt_n_17",
+            "v": "n"
+          },
+          "i": 16,
+          "t": "p"
+        }
+      ],
+      "i": 14,
+      "t": "div"
+    }
+  ],
+  "3d12be750f4c95c4": [
+    "Échéance : ",
+    {
+      "i": 1,
+      "k": "_gt_date_1",
+      "v": "d"
+    }
+  ],
+  "4c67de537adc9eb1": {
+    "c": [
+      {
+        "c": [
+          {
+            "i": 3,
+            "k": "_gt_n_3",
+            "v": "n"
+          },
+          " / ",
+          {
+            "i": 4,
+            "k": "_gt_n_4",
+            "v": "n"
+          },
+          " tâches"
+        ],
+        "i": 2,
+        "t": "span"
+      },
+      {
+        "c": [
+          {
+            "i": 6,
+            "k": "_gt_n_6",
+            "v": "n"
+          },
+          "% terminé"
+        ],
+        "i": 5,
+        "t": "span"
+      },
+      {
+        "c": [
+          {
+            "i": 8,
+            "k": "_gt_n_8",
+            "v": "n"
+          },
+          " membres de l'équipe"
+        ],
+        "i": 7,
+        "t": "span"
+      }
+    ],
+    "i": 1,
+    "t": "div"
+  },
+  "5bf8edece9b2d808": "Il s'agit d'un exemple d'application développée avec General Translation pour illustrer l'internationalisation dans un tableau de bord de gestion de projet.",
+  "700221ae60ca1748": "Aperçu du projet",
+  "a2f4deee7b983a8d": "Tableau de bord de projet",
+  "b50d1497849d3c54": "Dans les temps",
+  "bc32a29716dcc59f": "À risque",
+  "d4dcb9acf43d5276": "Un tableau de bord de gestion de projet qui illustre des échéances internationalisées, le nombre de tâches, les pourcentages d’achèvement et les tailles d’équipe avec une traduction générique.",
+  "f0e532aacfaab1f8": "En retard"
+}

@@ -1,0 +1,160 @@
+{
+  "10955b130f50df5a": "Realiza un seguimiento del progreso de todos los proyectos activos con fechas límite, finalización de tareas y asignación de equipos.",
+  "1146013aa94b9182": "Panel de proyecto | General Translation",
+  "2389ff8616eb4985": [
+    {
+      "c": [
+        {
+          "c": "Proyectos Totales",
+          "i": 2,
+          "t": "p"
+        },
+        {
+          "c": {
+            "i": 4,
+            "k": "_gt_n_4",
+            "v": "n"
+          },
+          "i": 3,
+          "t": "p"
+        }
+      ],
+      "i": 1,
+      "t": "div"
+    },
+    {
+      "c": [
+        {
+          "c": "Tareas Completadas",
+          "i": 6,
+          "t": "p"
+        },
+        {
+          "c": [
+            {
+              "i": 8,
+              "k": "_gt_n_8",
+              "v": "n"
+            },
+            " / ",
+            {
+              "i": 9,
+              "k": "_gt_n_9",
+              "v": "n"
+            }
+          ],
+          "i": 7,
+          "t": "p"
+        }
+      ],
+      "i": 5,
+      "t": "div"
+    },
+    {
+      "c": [
+        {
+          "c": "Finalización General",
+          "i": 11,
+          "t": "p"
+        },
+        {
+          "c": [
+            {
+              "i": 13,
+              "k": "_gt_n_13",
+              "v": "n"
+            },
+            "%"
+          ],
+          "i": 12,
+          "t": "p"
+        }
+      ],
+      "i": 10,
+      "t": "div"
+    },
+    {
+      "c": [
+        {
+          "c": "Miembros del Equipo",
+          "i": 15,
+          "t": "p"
+        },
+        {
+          "c": {
+            "i": 17,
+            "k": "_gt_n_17",
+            "v": "n"
+          },
+          "i": 16,
+          "t": "p"
+        }
+      ],
+      "i": 14,
+      "t": "div"
+    }
+  ],
+  "3d12be750f4c95c4": [
+    "Fecha límite: ",
+    {
+      "i": 1,
+      "k": "_gt_date_1",
+      "v": "d"
+    }
+  ],
+  "4c67de537adc9eb1": {
+    "c": [
+      {
+        "c": [
+          {
+            "i": 3,
+            "k": "_gt_n_3",
+            "v": "n"
+          },
+          " / ",
+          {
+            "i": 4,
+            "k": "_gt_n_4",
+            "v": "n"
+          },
+          " tareas"
+        ],
+        "i": 2,
+        "t": "span"
+      },
+      {
+        "c": [
+          {
+            "i": 6,
+            "k": "_gt_n_6",
+            "v": "n"
+          },
+          "% completado"
+        ],
+        "i": 5,
+        "t": "span"
+      },
+      {
+        "c": [
+          {
+            "i": 8,
+            "k": "_gt_n_8",
+            "v": "n"
+          },
+          " miembros del equipo"
+        ],
+        "i": 7,
+        "t": "span"
+      }
+    ],
+    "i": 1,
+    "t": "div"
+  },
+  "5bf8edece9b2d808": "Esta es una aplicación de ejemplo creada con General Translation para demostrar la internacionalización en un panel de gestión de proyectos.",
+  "700221ae60ca1748": "Resumen del proyecto",
+  "a2f4deee7b983a8d": "Panel de proyecto",
+  "b50d1497849d3c54": "En plazo",
+  "bc32a29716dcc59f": "En riesgo",
+  "d4dcb9acf43d5276": "Un panel de gestión de proyectos que muestra plazos internacionalizados, recuentos de tareas, porcentajes de finalización y tamaño del equipo con General Translation.",
+  "f0e532aacfaab1f8": "Retrasado"
+}
